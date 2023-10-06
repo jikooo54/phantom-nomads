@@ -3,3 +3,4 @@
 - 2023-10-02: add metadata generation script
 - 2023-10-02: add collection config
 - 2023-10-04: tweak gas limits in config
+- 2023-10-06: style landing page
