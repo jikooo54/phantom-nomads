@@ -6,3 +6,4 @@
 - 2023-10-06: style landing page
 - 2023-10-07: style landing page
 - 2023-10-25: optimize tokenURI loop
+- 2023-10-25: refactor contract for gas efficiency
