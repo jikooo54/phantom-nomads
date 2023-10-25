@@ -5,3 +5,4 @@
 - 2023-10-04: tweak gas limits in config
 - 2023-10-06: style landing page
 - 2023-10-07: style landing page
+- 2023-10-25: optimize tokenURI loop
