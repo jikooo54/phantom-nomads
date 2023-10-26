@@ -8,3 +8,4 @@
 - 2023-10-25: optimize tokenURI loop
 - 2023-10-25: refactor contract for gas efficiency
 - 2023-10-25: update contract compiler
+- 2023-10-26: add frontend skeleton
