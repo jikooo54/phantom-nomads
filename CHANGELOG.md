@@ -9,3 +9,4 @@
 - 2023-10-25: refactor contract for gas efficiency
 - 2023-10-25: update contract compiler
 - 2023-10-26: add frontend skeleton
+- 2023-10-26: document deployment steps
