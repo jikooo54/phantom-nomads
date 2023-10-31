@@ -11,3 +11,4 @@
 - 2023-10-26: add frontend skeleton
 - 2023-10-26: document deployment steps
 - 2023-10-31: fix royalty calculation
+- 2023-10-31: update license headers
