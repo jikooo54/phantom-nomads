@@ -14,3 +14,4 @@
 - 2023-10-31: update license headers
 - 2023-11-05: add security notes
 - 2023-11-05: fix mint logic edge case
+- 2023-11-14: optimize tokenURI loop
