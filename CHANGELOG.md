@@ -16,3 +16,4 @@
 - 2023-11-05: fix mint logic edge case
 - 2023-11-14: optimize tokenURI loop
 - 2023-11-14: add events for tracking
+- 2023-11-14: update license headers
