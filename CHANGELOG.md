@@ -17,3 +17,4 @@
 - 2023-11-14: optimize tokenURI loop
 - 2023-11-14: add events for tracking
 - 2023-11-14: update license headers
+- 2023-11-16: optimize tokenURI loop
