@@ -21,3 +21,4 @@
 - 2023-11-18: add CI workflow
 - 2023-11-18: add tests for the allowlist
 - 2023-11-18: update license headers
+- 2023-11-21: add opensea metadata fields
