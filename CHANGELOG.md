@@ -22,3 +22,4 @@
 - 2023-11-18: add tests for the allowlist
 - 2023-11-18: update license headers
 - 2023-11-21: add opensea metadata fields
+- 2023-11-21: refactor contract for gas efficiency
