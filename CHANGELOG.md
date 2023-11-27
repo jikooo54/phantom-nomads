@@ -25,3 +25,4 @@
 - 2023-11-21: refactor contract for gas efficiency
 - 2023-11-21: bump dependency versions
 - 2023-11-26: add events for tracking
+- 2023-11-27: update license headers
