@@ -29,3 +29,4 @@
 - 2023-11-30: refactor contract for gas efficiency
 - 2023-11-30: fix mint logic edge case
 - 2023-12-01: reduce contract size
+- 2023-12-01: add events for tracking
