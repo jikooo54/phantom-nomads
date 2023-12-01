@@ -30,3 +30,4 @@
 - 2023-11-30: fix mint logic edge case
 - 2023-12-01: reduce contract size
 - 2023-12-01: add events for tracking
+- 2023-12-01: add tests for the allowlist
