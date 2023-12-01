@@ -28,3 +28,4 @@
 - 2023-11-27: update license headers
 - 2023-11-30: refactor contract for gas efficiency
 - 2023-11-30: fix mint logic edge case
+- 2023-12-01: reduce contract size
