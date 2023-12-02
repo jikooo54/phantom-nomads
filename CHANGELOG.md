@@ -31,3 +31,4 @@
 - 2023-12-01: reduce contract size
 - 2023-12-01: add events for tracking
 - 2023-12-01: add tests for the allowlist
+- 2023-12-02: configure hardhat network
