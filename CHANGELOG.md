@@ -33,3 +33,4 @@
 - 2023-12-01: add tests for the allowlist
 - 2023-12-02: configure hardhat network
 - 2023-12-02: add events for tracking
+- 2023-12-04: document deployment steps
