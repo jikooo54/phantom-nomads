@@ -35,3 +35,4 @@
 - 2023-12-02: add events for tracking
 - 2023-12-04: document deployment steps
 - 2023-12-04: add collection config
+- 2023-12-04: update README with setup instructions
