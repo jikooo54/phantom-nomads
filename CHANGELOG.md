@@ -37,3 +37,4 @@
 - 2023-12-04: add collection config
 - 2023-12-04: update README with setup instructions
 - 2023-12-07: configure hardhat network
+- 2023-12-18: add .env.example
