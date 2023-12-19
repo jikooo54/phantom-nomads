@@ -40,3 +40,4 @@
 - 2023-12-18: add .env.example
 - 2023-12-18: fix mint logic edge case
 - 2023-12-19: fix nonce handling in mint
+- 2023-12-19: add security notes
