@@ -44,3 +44,4 @@
 - 2023-12-26: add events for tracking
 - 2023-12-26: configure hardhat network
 - 2023-12-31: style landing page
+- 2023-12-31: update contract compiler
