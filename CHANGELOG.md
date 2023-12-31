@@ -43,3 +43,4 @@
 - 2023-12-19: add security notes
 - 2023-12-26: add events for tracking
 - 2023-12-26: configure hardhat network
+- 2023-12-31: style landing page
