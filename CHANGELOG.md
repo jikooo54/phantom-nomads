@@ -46,3 +46,4 @@
 - 2023-12-31: style landing page
 - 2023-12-31: update contract compiler
 - 2024-01-09: update README with setup instructions
+- 2024-01-10: add pinata upload helper
