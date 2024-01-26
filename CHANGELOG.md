@@ -48,3 +48,4 @@
 - 2024-01-09: update README with setup instructions
 - 2024-01-10: add pinata upload helper
 - 2024-01-10: bump dependency versions
+- 2024-01-26: style landing page
