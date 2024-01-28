@@ -50,3 +50,4 @@
 - 2024-01-10: bump dependency versions
 - 2024-01-26: style landing page
 - 2024-01-28: wire up wallet connect
+- 2024-01-28: add pinata upload helper
