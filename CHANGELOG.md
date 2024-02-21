@@ -52,3 +52,4 @@
 - 2024-01-28: wire up wallet connect
 - 2024-01-28: add pinata upload helper
 - 2024-02-21: optimize tokenURI loop
+- 2024-02-21: add whitelist merkle verification
