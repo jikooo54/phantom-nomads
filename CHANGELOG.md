@@ -51,3 +51,4 @@
 - 2024-01-26: style landing page
 - 2024-01-28: wire up wallet connect
 - 2024-01-28: add pinata upload helper
+- 2024-02-21: optimize tokenURI loop
