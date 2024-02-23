@@ -53,3 +53,4 @@
 - 2024-01-28: add pinata upload helper
 - 2024-02-21: optimize tokenURI loop
 - 2024-02-21: add whitelist merkle verification
+- 2024-02-23: add frontend skeleton
