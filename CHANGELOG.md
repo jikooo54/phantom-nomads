@@ -55,3 +55,4 @@
 - 2024-02-21: add whitelist merkle verification
 - 2024-02-23: add frontend skeleton
 - 2024-02-23: add opensea metadata fields
+- 2024-02-23: add tests for the allowlist
