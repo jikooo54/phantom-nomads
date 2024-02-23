@@ -54,3 +54,4 @@
 - 2024-02-21: optimize tokenURI loop
 - 2024-02-21: add whitelist merkle verification
 - 2024-02-23: add frontend skeleton
+- 2024-02-23: add opensea metadata fields
