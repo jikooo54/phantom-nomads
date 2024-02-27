@@ -58,3 +58,4 @@
 - 2024-02-23: add tests for the allowlist
 - 2024-02-25: add metadata generation script
 - 2024-02-25: add opensea metadata fields
+- 2024-02-27: add security notes
